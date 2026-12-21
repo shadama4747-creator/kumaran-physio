@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kumaran Physiotherapy Centre and Sports Injury Clinic, Tiruppur</title>
+<meta name="description" content="Physiotherapy in Tiruppur for sports injuries, back and neck pain, stroke recovery and post-surgical rehab. Opposite Ramanas Hotel, near the old bus stand. Rated 5.0 on Google. Call 96778 63367.">
+<meta name="theme-color" content="#062B33">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kumaran Physiotherapy Centre and Sports Injury Clinic">
+<meta property="og:description" content="Sports injury, spine and stroke rehabilitation in Tiruppur. Open every day.">
+<meta property="og:image" content="assets/img/clinic-room.webp">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=5">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":["MedicalBusiness","LocalBusiness"],"name":"Kumaran Physiotherapy Centre and Sports Injury Clinic","telephone":"+919677863367","address":{"@type":"PostalAddress","streetAddress":"236/2 Sherif Complex, opp. Ramanas Hotel, near old bus stand, Kuppanna Chettiyar Thottam","addressLocality":"Tiruppur","addressRegion":"Tamil Nadu","postalCode":"641604","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":11.0952567,"longitude":77.3481493},"openingHours":"Mo-Su 09:00-21:30"}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Kumaran Physiotherapy, home">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><use href="#mark"/></svg>
+    <span><b>Kumaran</b><i>Physiotherapy</i></span>
+  </a>
+  <nav id="menu" aria-label="Main">
+    <a href="#pain">Find your pain</a>
+    <a href="#treatments">Treatments</a>
+    <a href="#team">Physiotherapists</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="btn btn-mint nav-cta" href="#visit">Book a visit</a>
+  <button class="burger" aria-expanded="false" aria-controls="menu"><span>Menu</span></button>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 48 48">
+    <circle cx="25" cy="7.5" r="4.2" fill="currentColor"/>
+    <path d="M6 16.5c7 .9 12.600 .2 17.200-2.200 1.300-.6 2.700-.6 4 0 4.300 1.900 9.300 2 15.800 0-4.600 3.900-9.300 5.900-13.900 6.200-.5 8.300-1.800 16.800-4.800 25.500-1.400-8.300-1.900-16.600-1.600-25.200C16.900 20.800 11.200 19.700 6 16.500Z" fill="currentColor"/>
+    <path d="M10.500 24c6 3.500 9.300 9.800 9.600 18.800C13 39.500 9 33 10.500 24Z" fill="#4FC98A"/>
+    <path d="M41 20.500c1.700 10.500-2.900 18.700-12.400 23C28.300 33.800 32.400 25.600 41 20.500Z" fill="#4FC98A"/>
+  </symbol>
+</svg>
+
+<main id="main">
+<div class="stage" id="top">
+  <div class="figure-layer" aria-hidden="true"><canvas id="figure"></canvas><div class="tag" id="tag"><span></span></div></div>
+
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Move again without the pain.</h1>
+      <p class="tamil" lang="ta">குமரன் பிசியோதெரபி மையம், திருப்பூர்</p>
+      <p class="lead">Hands-on physiotherapy for sports injuries, back and joint pain, and recovery after surgery or stroke.</p>
+      <div class="actions">
+        <a class="btn btn-mint" href="#visit">Book a visit</a>
+        <a class="btn btn-line" href="tel:+919677863367">Call 96778 63367</a>
+      </div>
+      <a class="rating" href="#reviews"><b>5.0</b><span><span class="stars" aria-hidden="true">★★★★★</span>102 reviews on Google</span></a>
+    </div>
+    <div class="hero-slot" id="slot-hero"></div>
+    <aside class="doctor" aria-label="Physiotherapists at the clinic">
+      <div class="doctor-tabs" role="group" aria-label="Choose a physiotherapist"></div>
+      <figure class="doctor-photo"><img alt="" width="600" height="700" fetchpriority="high"><figcaption>Illustrative photo</figcaption></figure>
+      <div class="doctor-body" aria-live="polite">
+        <h2></h2><p class="role"></p><dl></dl>
+        <p class="fee">Consultation <b>₹150</b> per visit</p>
+      </div>
+    </aside>
+    <button class="motion" id="motion" type="button" hidden>Play motion</button>
+  </section>
+
+  <section class="map" id="pain">
+    <div class="map-head">
+      <h2>Where does it hurt?</h2>
+      <p>Choose a spot on the body, or pick from the list. Drag the figure to turn it.</p>
+      <div class="areas" id="areas" role="group" aria-label="Body areas"></div>
+    </div>
+    <div class="map-slot" id="slot-map"><div class="spots" id="spots"></div></div>
+    <div class="map-panel" id="panel" aria-live="polite"></div>
+  </section>
+</div>
+
+<section class="approach" id="approach">
+  <div class="wrap">
+    <h2>From the first sore day to full strength</h2>
+    <p class="intro">Treatment follows five stages. Where you start depends on your assessment, and you move on when your body is ready.</p>
+  </div>
+  <ol class="stages" id="stages">
+    <li class="on"><button type="button" aria-expanded="true"><img src="assets/img/knee-tens.webp" alt="Electrotherapy being applied around a knee" loading="lazy"><span class="n">1</span><span class="t">Pain relief</span><span class="d">Calm the area first, with hands-on care and electrotherapy.</span></button></li>
+    <li><button type="button" aria-expanded="false"><img src="assets/img/wrist.webp" alt="A physiotherapist easing a patient’s wrist" loading="lazy"><span class="n">2</span><span class="t">Restore mobility</span><span class="d">Free up stiff joints so you can bend, reach and turn again.</span></button></li>
+    <li><button type="button" aria-expanded="false"><img src="assets/img/dumbbell.webp" alt="Guided strengthening with light dumbbells" loading="lazy"><span class="n">3</span><span class="t">Strength training</span><span class="d">Build up the muscles that support the injured part.</span></button></li>
+    <li><button type="button" aria-expanded="false"><img src="assets/img/band.webp" alt="Resistance band exercise with guidance" loading="lazy"><span class="n">4</span><span class="t">Prevent re-injury</span><span class="d">Correct the habits and weak spots that caused it.</span></button></li>
+    <li><button type="button" aria-expanded="false"><img src="assets/img/runner.webp" alt="A runner on an athletics track" loading="lazy"><span class="n">5</span><span class="t">Return to performance</span><span class="d">Go back to work, sport and daily life with confidence.</span></button></li>
+  </ol>
+</section>
+
+<section class="treat" id="treatments">
+  <div class="wrap treat-grid">
+    <div class="treat-side">
+      <h2>What we treat</h2>
+      <div class="treat-photo"><img id="treat-img" src="assets/img/blocks.webp" alt="" loading="lazy"></div>
+    </div>
+    <div class="treat-list" id="treat-list">
+      <details open data-img="blocks"><summary>Sports injuries</summary><p>Sprains and strains, ligament injuries, muscle tears and tendonitis, from the first days through to your return to play.</p></details>
+      <details data-img="hands-spine"><summary>Back, neck and disc problems</summary><p>Prolapsed disc (PIVD), cervical and lumbar spondylitis and long-standing back pain, treated with spine mobilisation and guided exercise.</p></details>
+      <details data-img="knee-tens"><summary>After a fracture or surgery</summary><p>Rebuild movement and strength once your doctor clears you to begin.</p></details>
+      <details data-img="grip"><summary>Stroke recovery</summary><p>Clinical and stroke physiotherapy to work on balance, grip, walking and everyday tasks. Bell’s palsy is treated here too.</p></details>
+      <details data-img="arm-guide"><summary>Pelvic rehabilitation</summary><p>Private, respectful care to rebuild pelvic strength and control.</p></details>
+      <details data-img="shoulder"><summary>Taping</summary><p>Support for a joint or muscle while it heals or while you train.</p></details>
+      <details data-img="wrist"><summary>Physiotherapy at home</summary><p>Home visits for patients who find it hard to travel. Call to ask about your area.</p></details>
+      <details data-img="dumbbell"><summary>Online consultation and fitness</summary><p>Speak to us remotely, or get a plan to build fitness safely.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="clinic" id="team">
+  <figure class="clinic-hero"><img src="assets/img/clinic-room.webp" alt="The treatment room at Kumaran Physiotherapy, with curtained beds and therapy equipment" loading="lazy" width="1800" height="1355"></figure>
+  <div class="wrap clinic-grid">
+    <div class="clinic-copy">
+      <h2>Inside the clinic, near the old bus stand</h2>
+      <p>Curtained treatment beds, traction, and electrotherapy equipment in one room, with a separate desk for your first consultation.</p>
+    </div>
+    <div class="people">
+      <h3 class="people-title">Your physiotherapists</h3>
+      <article><h3>Dr. M. Tamilarasu</h3><p>Consultant physiotherapist, MPT (Sports). Member of the Indian Association of Physiotherapists.</p></article>
+      <article><h3>Dr. N. Saranya</h3><p>Physiotherapist, BPT. Around 12 years of experience. Patients mention a gentle approach and clear explanations of their condition and treatment plan.</p></article>
+    </div>
+    <figure class="c1"><img src="assets/img/clinic-bay.webp" alt="A curtained treatment bay with electrotherapy units" loading="lazy" width="1800" height="1355"><figcaption>Treatment bay</figcaption></figure>
+    <figure class="c2"><img src="assets/img/clinic-desk.webp" alt="The consultation desk at the clinic" loading="lazy" width="1800" height="1012"><figcaption>Consultation desk</figcaption></figure>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="rev-head">
+      <p class="big" aria-hidden="true">5.0</p>
+      <div><h2>98 of 102 reviews give five stars</h2>
+      <p>Excerpts from Google reviews, in patients’ own words. <a href="https://www.google.com/maps/search/?api=1&query=Kumaran%20Physiotherapy%20Centre%20and%20Sports%20Injury%20Clinic%20Tiruppur" target="_blank" rel="noopener">Read them all on Google</a></p></div>
+    </div>
+    <div class="rev-grid">
+      <blockquote class="r1"><p>I consulted here for my L4-L5 disc bulge with nerve irritation, which was causing significant pain and discomfort. I underwent treatment for 10 days, and my pain has improved significantly.</p><cite>Ponnu Samy</cite></blockquote>
+      <blockquote><p>I went to this hospital for physiotherapy for my back pain. The treatment was very good and the physiotherapist explained everything clearly. I felt better after the treatment.</p><cite>Hema Sadasivam</cite></blockquote>
+      <blockquote><p>Good treatment for my back pain. The physiotherapy was really helpful, and the staff were friendly and supportive.</p><cite>Varshini Perumal</cite></blockquote>
+      <blockquote class="r4"><p>A gentle care needed by every injury to heal and better recovery, which is offered especially in a polite manner with reasonable expense.</p><cite>Dhanalakshmi S</cite></blockquote>
+    </div>
+    <p class="fine">Each person’s recovery is different. Ratings checked on 21 December 2026.</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <form id="book" novalidate>
+      <h2>Book a visit</h2>
+      <p>Fill this in and WhatsApp opens with your message ready to send.</p>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>What needs treatment?<select name="area" id="area"></select></label>
+      <div class="two">
+        <label>Preferred day<input type="date" name="date" id="date"></label>
+        <label>Preferred time<select name="time"><option>Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+      </div>
+      <label>Anything we should know? <span>Optional</span><textarea name="note" rows="3" placeholder="For example, knee pain for two weeks"></textarea></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn btn-teal" type="submit">Send on WhatsApp</button>
+    </form>
+    <div class="info">
+      <p class="status" id="open"></p>
+      <dl>
+        <div><dt>Hours</dt><dd>Every day, 9 am to 9.30 pm</dd></div>
+        <div><dt>Address</dt><dd>236/2 Sherif Complex, opposite Ramanas Hotel, near the old bus stand, Kuppanna Chettiyar Thottam, Tiruppur 641604</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+919677863367">96778 63367</a></dd></div>
+        <div><dt>Consultation</dt><dd>₹150 per visit</dd></div>
+        <div><dt>Access</dt><dd>Wheelchair-accessible entrance</dd></div>
+      </dl>
+      <div class="mapbox"><iframe title="Map to Kumaran Physiotherapy Centre" src="https://www.google.com/maps?q=11.0952567,77.3481493&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      <a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&query=Kumaran%20Physiotherapy%20Centre%20and%20Sports%20Injury%20Clinic%20Tiruppur" target="_blank" rel="noopener">Get directions</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="f-name" lang="ta">குமரன் பிசியோதெரபி</p>
+    <p>Kumaran Physiotherapy Centre and Sports Injury Clinic, Tiruppur</p>
+    <p class="fine">Treatment and exercise photos are licensed stock images. Photos of the rooms were taken at the clinic. This site gives general information and does not replace an assessment.</p>
+  </div>
+</footer>
+
+<div class="bar" aria-label="Quick contact">
+  <a href="tel:+919677863367">Call</a><a href="https://wa.me/919677863367" target="_blank" rel="noopener">WhatsApp</a><a href="#visit" class="hot">Book</a>
+</div>
+<script src="config.js?v=5"></script>
+<script src="figure.js?v=5"></script>
+<script src="app.js?v=5"></script>
+</body>
+</html>
